@@ -1,4 +1,4 @@
-package Tema8;
+package Tema8.Ejemplos;
 
 import java.util.Scanner;
 

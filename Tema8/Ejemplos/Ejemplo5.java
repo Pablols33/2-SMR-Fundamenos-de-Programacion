@@ -1,4 +1,4 @@
-package Tema8;
+package Tema8.Ejemplos;
 
 public class Ejemplo5 {
     public static void main(String[] args) {
